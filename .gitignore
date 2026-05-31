@@ -1,0 +1,7 @@
+.env
+.venv/
+*.pyc 
+.codex/
+__pycache__/
+openspec/
+manual_outputs/
